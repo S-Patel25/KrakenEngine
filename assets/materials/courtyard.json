@@ -1,0 +1,10 @@
+{
+  "tint": [1, 1, 1, 1],
+  "specular": 0.12,
+  "shininess": 22,
+  "uvScale": 10,
+  "emissive": 0,
+  "normalStrength": 1.05,
+  "albedo": "builtin://texture/stone",
+  "normal": "builtin://texture/stone_normal"
+}

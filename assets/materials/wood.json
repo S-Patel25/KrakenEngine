@@ -1,0 +1,10 @@
+{
+  "tint": [1, 1, 1, 1],
+  "specular": 0.16,
+  "shininess": 28,
+  "uvScale": 1.4,
+  "emissive": 0,
+  "normalStrength": 0.95,
+  "albedo": "builtin://texture/wood",
+  "normal": "builtin://texture/wood_normal"
+}

@@ -1,0 +1,10 @@
+{
+  "tint": [1.0, 0.55, 0.15, 1],
+  "specular": 0.0,
+  "shininess": 8,
+  "uvScale": 1,
+  "emissive": 1.6,
+  "normalStrength": 0.0,
+  "albedo": "builtin://texture/white",
+  "normal": "builtin://texture/flat_normal"
+}

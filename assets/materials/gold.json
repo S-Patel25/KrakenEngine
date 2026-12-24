@@ -1,0 +1,10 @@
+{
+  "tint": [0.95, 0.76, 0.28, 1],
+  "specular": 0.75,
+  "shininess": 56,
+  "uvScale": 2,
+  "emissive": 0,
+  "normalStrength": 0.45,
+  "albedo": "builtin://texture/metal",
+  "normal": "builtin://texture/metal_normal"
+}

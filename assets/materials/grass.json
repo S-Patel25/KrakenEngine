@@ -1,0 +1,10 @@
+{
+  "tint": [1, 1, 1, 1],
+  "specular": 0.04,
+  "shininess": 8,
+  "uvScale": 32,
+  "emissive": 0,
+  "normalStrength": 0.85,
+  "albedo": "builtin://texture/grass",
+  "normal": "builtin://texture/grass_normal"
+}
